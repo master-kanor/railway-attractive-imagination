@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@tiny-fish/cli": "^0.59.0",
+    "better-sqlite3": "^13.2.0",
+    "mcporter": "^0.18.0"
+  }
+}

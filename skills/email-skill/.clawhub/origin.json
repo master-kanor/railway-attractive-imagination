@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "email-skill",
+  "ownerHandle": "awspace",
+  "installedAt": 1797117813118,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0137a0a0deb610f4838efcb8365af0d5ae61cc8a8a7a682974b72033badffaba",
+    "integrity": "sha256-ATegoN62EPSDjvy4Nlrw1a5hzIqKemgpdLcgM7rf+ro="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "cf363321b84c636571305008e9a15fc55ed244688443f8eba51dcde92a5a45e1"
+  },
+  "fileTreeSha256": "sha256:a736e69a13ca7b473484b6fb5bb48cf52b981cfa66ff467ee8f84c7eb6c34bf7",
+  "installedVersion": "0.1.0"
+}

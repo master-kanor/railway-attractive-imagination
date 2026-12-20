@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "notion-api-skill",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797120664030,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "c277592facc760da1208cd2e46b5e9ef98c4cd075092e8e68c41b71c4e4b8fa6",
+    "integrity": "sha256-wndZL6zHYNoSCM0uRrXp75jEzQdQkujmjEG3HE5Lj6Y="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "ef83d9f48702bf717b946e70fdf2933a5b62d8f437e7b79f0bcbb3d56bdec96b"
+  },
+  "fileTreeSha256": "sha256:92636f2f0c06d3c33cdc3fc5a101a03bde51457676128a541e5338fc25fb33ab",
+  "installedVersion": "1.2.8"
+}

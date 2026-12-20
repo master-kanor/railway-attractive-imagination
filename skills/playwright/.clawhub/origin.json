@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "playwright",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797139576938,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0d99fdebcebb1d7bdf218cecd596b8c3fb6080c83446e7c13d901659f9da98a7",
+    "integrity": "sha256-DZn96867HXvfIYzs1Za4w/tggMg0RufBPZAWWfnamKc="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "7fc651f770d1ab18e1b48dac66ac58d456896d455846bb649fc635182aaac6a4"
+  },
+  "fileTreeSha256": "sha256:0cbaec3d29346833869c9cf2324da98a4a53aab11ff96492fadeaa950abb39cc",
+  "installedVersion": "1.0.4"
+}

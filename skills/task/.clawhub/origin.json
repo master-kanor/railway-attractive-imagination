@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "task",
+  "ownerHandle": "amirbrooks",
+  "installedAt": 1797117877884,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "68ef2193407e70970e4bd45e355a9642394601b135f000ace3136e29c0ceb445",
+    "integrity": "sha256-aO8hk0B+cJcOS9ReNVqWQjlGAbE18ACs4xNuKcDOtEU="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "129ffe24ca5df7fc8fe5663cf8162c81fbc9c39162f6a937bb4ce9f26264dd3e"
+  },
+  "fileTreeSha256": "sha256:da4864a2ea4c91ea3591f3d8c29450f03a3bc0d58dbf98be60d9b60064853cde",
+  "installedVersion": "0.1.0"
+}

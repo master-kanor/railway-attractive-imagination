@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "planning-with-files",
+  "ownerHandle": "othmanadi",
+  "installedAt": 1797120171947,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "e2fc4ef71b4d7ef2e756de07ceb2b014d5f2dd036384b9a2465f94a0fdc8e591",
+    "integrity": "sha256-4vxO9xtNfvLnVt4HzrKwFNXy3QNjhLmiRl+UoP3I5ZE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "279553bbebcccde03dfdee44fa4a5e0f2f33bcd61216c9571195097ceae3279d"
+  },
+  "fileTreeSha256": "sha256:90e3b7302e351a7171aa8a1e2bc7b7b82156b9cec8aa5cba144edbadf4724b67",
+  "installedVersion": "3.32.1"
+}

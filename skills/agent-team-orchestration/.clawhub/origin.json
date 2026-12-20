@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "agent-team-orchestration",
+  "ownerHandle": "arminnaimi",
+  "installedAt": 1797122813648,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "b1ff0d3dced625fec84e9d6023d053aff3062b20899d84a1317bae5e04caf702",
+    "integrity": "sha256-sf8NPc7WJf7ITp1gI9BTr/MGKyCJnYShMXuuXgTK9wI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "ee8204c92884c727eae1c8c4007df5bc7aaa36595859cd462112982b5ffe1b4c"
+  },
+  "fileTreeSha256": "sha256:ecdf232507b8df2e8c8c837b3ea6bd33db1efe9474c975566cd3b0cdebcfd936",
+  "installedVersion": "1.0.0"
+}

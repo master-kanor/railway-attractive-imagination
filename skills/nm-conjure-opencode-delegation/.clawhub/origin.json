@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "nm-conjure-opencode-delegation",
+  "ownerHandle": "athola",
+  "installedAt": 1797133891618,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "50f1df4db026f7eeb8781f4a04db20e6585d707e1277fe0e9c625e6665fd1e6b",
+    "integrity": "sha256-UPHfTbAm9+64eB9KBNsg5lhdcH4Sd/4OnGJeZmX9Hms="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "a6b661c613d20952467f08a11adf8d5ac9ac469f19dbc78621d25831977b95b4"
+  },
+  "fileTreeSha256": "sha256:a38dc6b3885f6a4970f84872963c1a687e1bc52d2e3daac257977dd37401a67a",
+  "installedVersion": "1.10.5"
+}

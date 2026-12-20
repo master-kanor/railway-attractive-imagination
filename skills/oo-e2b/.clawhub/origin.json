@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "oo-e2b",
+  "ownerHandle": "oomol",
+  "installedAt": 1797135500014,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "478f75fe9c8d95d9879e51b6224fc591f10e492f0cc3b8c74a17c6e1ef5b9f89",
+    "integrity": "sha256-R491/pyNldmHnlG2Ik/FkfEOSS8Mw7jHShfG4e9bn4k="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "da8057843775093bdd3af67c44e1b5afa88dd30cfe21c0a089a1c216b30e2d2f"
+  },
+  "fileTreeSha256": "sha256:8a036a831d9f6a7b5524d0c038677c6f923f8306ee4853db5784cb2b76e767d4",
+  "installedVersion": "1.0.5"
+}

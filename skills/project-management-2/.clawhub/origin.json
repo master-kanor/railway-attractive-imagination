@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "project-management-2",
+  "ownerHandle": "jk-0001",
+  "installedAt": 1797117770570,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "05af5130395e86098e6c0caa91fa0317003c05189f33dc64ac1ab6f5d338d322",
+    "integrity": "sha256-Ba9RMDlehgmObAyqkfoDFwA8BRifM9xkrBq29dM40yI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "bccfab9e661f0258890f00fbc35d98e2ed098f451b02f70d5bcc99f285774870"
+  },
+  "fileTreeSha256": "sha256:6ff23daf1f9804ee755adbf60d37d0a7a178826e3a7e97cf4c62c91725956304",
+  "installedVersion": "0.1.0"
+}

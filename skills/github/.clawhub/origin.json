@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "github",
+  "ownerHandle": "dennisrongo",
+  "installedAt": 1797117829597,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "279b175423d89bb95875f2dc9f4bceedd2bae1fe49f427502474ddf9a67650df",
+    "integrity": "sha256-J5sXVCPYm7lYdfLcn0vO7dK64f5J9CdQJHTd+aZ2UN8="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "2db0001f95b9f33802245ab690e54436e55bfb7ec767631b8585cb0ef9b47c9b"
+  },
+  "fileTreeSha256": "sha256:76151692847220b65fc49afbf03f4dc347593f2e3a54cd27f2eb529b57b150b2",
+  "installedVersion": "1.0.0"
+}

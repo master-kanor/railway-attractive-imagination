@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "slack-api",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797120695563,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "ce0da50ee66ceb271375a87a6282017d08c00ec42410f7e37ee8888ec8c23729",
+    "integrity": "sha256-zg2lDuZs6ycTdah6YoIBfQjADsQkEPfjfuiIjsjCNyk="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "35935ed3836b7e2d36e0cd8b87da0b575f436096f3a760011f8fd216279cd369"
+  },
+  "fileTreeSha256": "sha256:d7d62f3082e36ff3300670446688bf2efae4c37467a4529e40f7a22ce5f85bf0",
+  "installedVersion": "1.2.13"
+}

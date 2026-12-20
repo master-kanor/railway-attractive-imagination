@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "nm-conjure-gemini-delegation",
+  "ownerHandle": "athola",
+  "installedAt": 1797133920968,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "d3313fbbf747446d604583a6544563b8f66fff28e741fae3a050e53f08040493",
+    "integrity": "sha256-0zE/u/dHRG1gRYOmVEVjuPZv/yjnQfrjoFDlPwgEBJM="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9d1bb865414dea56e905032a43b6d696251f38ff84f02a30f2708132d691a3b1"
+  },
+  "fileTreeSha256": "sha256:be090a932d0726f6c0e2c3790766f8ddf4a14c90e7597a0adce6b3484cf196db",
+  "installedVersion": "1.10.5"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "openai-whisper-api",
+  "ownerHandle": "steipete",
+  "installedAt": 1797120024407,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "bfa134e83fdb280ff083803e9c4719f2def5e108bdb3d906012b9a87a9fbd5be",
+    "integrity": "sha256-v6E06D/bKA/wg4A+nEcZ8t714Qi9s9kGASuah6n71b4="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4cd90ed4d059a385948ffbf2896764a7db66dfbd06010d699b269e89e3f586be"
+  },
+  "fileTreeSha256": "sha256:08eb6a7ce65a0ab07ae5b74735316ca1c550fff34f61c903e09d2e49494b9632",
+  "installedVersion": "1.0.0"
+}

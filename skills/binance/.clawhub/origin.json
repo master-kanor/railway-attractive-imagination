@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "binance",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797122056771,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "3f4102a542b1532089b025b9549175af55ea67d236904e9a96198a85375d5d8a",
+    "integrity": "sha256-P0ECpUKxUyCJsCW5VJF1r1XqZ9I2kE6alhmKhTddXYo="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "912c20a3d7eda5ff07876d40afb13bf36eac16dc7ca9cb8b93d6dffa034041d0"
+  },
+  "fileTreeSha256": "sha256:65e59bab4414440ae917c3931c55ae736da1308d599721ccb6dd639d8645dbfa",
+  "installedVersion": "1.0.0"
+}

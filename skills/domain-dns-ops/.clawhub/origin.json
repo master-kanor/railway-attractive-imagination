@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "domain-dns-ops",
+  "ownerHandle": "steipete",
+  "installedAt": 1797122667627,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "9576218325fbdc2866a1476193f49cf72ebead227c041ba8d220d8ab304a46ad",
+    "integrity": "sha256-lXYhgyX73ChmoUdhk/Sc9y6+rSJ8BBuo0iDYqzBKRq0="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "e48baf1650400293134de64c61659dc452aee5c65808bdb616bcd0d75b845c13"
+  },
+  "fileTreeSha256": "sha256:7058705a74772f7d7bfcf4460d3aeb5941a444cd6e68e06f634255f875dd992d",
+  "installedVersion": "1.0.0"
+}

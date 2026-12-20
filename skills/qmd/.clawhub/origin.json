@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "qmd",
+  "ownerHandle": "steipete",
+  "installedAt": 1797120049883,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "660d5b3111739eddd98048548e17bbc61bf030ad6cb8f4fe72fedc0d80602ea2",
+    "integrity": "sha256-Zg1bMRFznt3ZgEhUjhe7xhvwMK1suPT+cv7cDYBgLqI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "8d0a688885a61062a655259d755d050e5a51a54d80fe1c1643756bf0dbba41cf"
+  },
+  "fileTreeSha256": "sha256:51379098438018fa549fac67f8d40c8cb0984defb3b05cb91111ff03ff9a6e2b",
+  "installedVersion": "1.0.0"
+}

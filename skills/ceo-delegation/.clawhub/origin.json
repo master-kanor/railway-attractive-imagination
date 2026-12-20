@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ceo-delegation",
+  "ownerHandle": "eisonme",
+  "installedAt": 1797133866019,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "49637017f2dd58d7688a1a85ab94931cb777875f5a9e53f6da9d58f2a27603ae",
+    "integrity": "sha256-SWNwF/LdWNdoihqFq5STHLd3h19anlP22p1Y8qJ2A64="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "1a4449f1d8c445407e88960777e509a9de34725dd29bdba926ccb54f4381ee49"
+  },
+  "fileTreeSha256": "sha256:c57b48d8acc791266eee4d128d73212f6d3bf8dcc413f274d9578144f0622f83",
+  "installedVersion": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "composio-cli",
+  "ownerHandle": "composio",
+  "installedAt": 1797135629142,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "9ddbe7ef02266663d82f30765586b0124a89cd42c04271c968f9241e0fa4c45e",
+    "integrity": "sha256-ndvn7wImZmPYLzB2VYawEkqJzULAQnHJaPkkHg+kxF4="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4a7c893cb983e828bb15045b3fad94269852227fed9699550791918af330f66f"
+  },
+  "fileTreeSha256": "sha256:5bf9685da4e0ee3d2a8ca6611a6a93a83b8b539848a4f3af02f717a616558a0c",
+  "installedVersion": "0.1.0"
+}

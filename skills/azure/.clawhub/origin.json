@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "azure",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120845376,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "15420824f7196c4def5a93d4a4db0a4e3eb7d6761c8e06f9ac04ad1ce89664e8",
+    "integrity": "sha256-FUIIJPcZbE3vWpPUpNsKTj631nYcjgb5rAStHOiWZOg="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "e7716c90dab7aa673b57bb804d7bd00f73d8e0773014001dfe3a3f7e5c65bbb7"
+  },
+  "fileTreeSha256": "sha256:64edcb862438414dc723445fbc4d00b6884834a9e05ca583c6bf9695b67573d0",
+  "installedVersion": "1.0.2"
+}

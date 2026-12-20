@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "slack",
+  "ownerHandle": "steipete",
+  "installedAt": 1797117862329,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "91922e1616970ef2f10a1b0f7cab64fd8fa98ead9903b8f5e715b97bf873e502",
+    "integrity": "sha256-kZIuFhaXDvLxChsPfKtk/Y+pjq2ZA7j15xW5e/hz5QI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "e15de2ab67a9ee4949c4fce1e5a2685da7eb4575096c1b10bd898499fc844eb3"
+  },
+  "fileTreeSha256": "sha256:695c156884d4ac84761a2a105615b69a0c44b30cb08c2bfef00c92cb52bfda58",
+  "installedVersion": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "aws",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120809274,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "e19058423cecb98df69cdb466542c324b16f38c62fe878b69990102fffe89aa9",
+    "integrity": "sha256-4ZBYQjzsuY32nNtGZULDJLFvOMYv6Hi2mZAQL//omqk="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9730c9540e0d50ff0292f872ec2b2fa81a950c7075b27d9ae2e62cf423f9bb63"
+  },
+  "fileTreeSha256": "sha256:7e2aea24399af5af6ac70441c1f33bcb79ca8ae2425e60c85c0620b032f07f0d",
+  "installedVersion": "1.0.7"
+}

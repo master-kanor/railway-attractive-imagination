@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "api-gateway",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797122733661,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "32cde8e8279d8bfefd9651632fd0a1abe1fe1aa3435510f41187afbdfb282d22",
+    "integrity": "sha256-Ms3o6Cedi/79llFjL9Chq+H+GqNDVRD0EYevvfsoLSI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "c1efbb6b6198ea750998d68df13f7dc44fccbb1370ee3ff7927163f55bc51639"
+  },
+  "fileTreeSha256": "sha256:9387699eb446849a061c85ee31b49389724593e61c9fe4fa64df639e6d942cb9",
+  "installedVersion": "1.2.71"
+}

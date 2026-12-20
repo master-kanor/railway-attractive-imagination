@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "pre-compact",
+  "ownerHandle": "tenequm",
+  "installedAt": 1797135598283,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "4dda180d4bbf923243d5866927c8390ba402b6bac343c8a30b8019b0a81d1d71",
+    "integrity": "sha256-TdoYDUu/kjJD1YZpJ8g5C6QCtrrDQ8ijC4AZsKgdHXE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "900ad66ea0de9ea9ff1f0e16f365bbfb36b519c26c2925d379be7fc6c5688b3d"
+  },
+  "fileTreeSha256": "sha256:effa65469607c4666a61479a2d6b4331eed4d4a2ce37869f462ab8b8886274dd",
+  "installedVersion": "0.1.5"
+}

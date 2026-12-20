@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "monitoring",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797117934030,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "f65603ca8bf970425c31bd88cc6cd7bda42c7a1cb36f7d9f606e864307aa476a",
+    "integrity": "sha256-9lYDyov5cEJcMb2IzGzXvaQsehyzb32fYG6GQweqR2o="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "6ad765fdd5f46959a76bf62cbdc47fe37430e364c03143d3886524b522a6ac63"
+  },
+  "fileTreeSha256": "sha256:91e9da4b1c3747bb3e7f5b439813f14f6ff09070ecda1bafcd01553f73466f9d",
+  "installedVersion": "1.0.0"
+}

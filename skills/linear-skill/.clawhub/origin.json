@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "linear-skill",
+  "ownerHandle": "matrixy",
+  "installedAt": 1797119624633,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "2bc1281f08cdb8c914cd56dc1e35f2756c15210fe57b7644abfa86ca312795d6",
+    "integrity": "sha256-K8EoHwjNuMkUzVbcHjXydWwVIQ/le3ZEq/qGyjEnldY="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "e7d1bdda23d41a65933c63cdb1bb94b44462ce8676a15674b776c9cce2b8eb23"
+  },
+  "fileTreeSha256": "sha256:ff68403bec8b244acebc5307b18d0306d5c0de255fea9557e7d06ac0f1b6bcc9",
+  "installedVersion": "1.0.0"
+}

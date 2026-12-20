@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "redis-store",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120865775,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "f1d85f685eb2382ed839daaf60e298d5ae6b52de978ed077ff73177df4b46e0c",
+    "integrity": "sha256-8dhfaF6yOC7YOdqvYOKY1a5rUt6XjtB3/3MXffS0bgw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "b1b048aff35dbaa7d0fd3283e6b11f48d64293553e9db26e069dba8a18b06af8"
+  },
+  "fileTreeSha256": "sha256:ec37cbe07adb288a03ca70f30bde72138a444190bfaa338ff663b945fd0ee4cd",
+  "installedVersion": "1.0.1"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "oo-cloudflare-mcp",
+  "ownerHandle": "oomol",
+  "installedAt": 1797156826911,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "d22f4236eab90022b424e9b7ad6400f2dc7e2e93ecefb2861463551f3fbfe70b",
+    "integrity": "sha256-0i9CNuq5ACK0JOm3rWQA8tx+LpPs77KGFGNVHz+/5ws="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4486f4cbfb4c419358fc630f8246dd984829647b06fbbebb486ccfe34dafcc92"
+  },
+  "fileTreeSha256": "sha256:0231d24e59ca1c9111bb0f0733843b7f845f85132f1de8bc34bff2cfb3616709",
+  "installedVersion": "1.0.5"
+}

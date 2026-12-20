@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "agents-sdk",
+  "ownerHandle": "creativerezz",
+  "installedAt": 1797156880859,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "3284024d0948d70ed3b09cd4ba771c0759966b6fedce7b31557122b0bfa74964",
+    "integrity": "sha256-MoQCTQlI1w7TsJzUunccB1mWa2/tznsxVXEisL+nSWQ="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "a05244d3cfb23330daff956ec28a990241f5dbbe489cd7fd6489c8f76bb60877"
+  },
+  "fileTreeSha256": "sha256:00ebdafc70524d29f659fb2225343baf2381b634684748ccb540d3046bf448ee",
+  "installedVersion": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "cloudflare-infrastructure",
+  "ownerHandle": "hith3sh",
+  "installedAt": 1797122677082,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "1a94dd1606a2ec8c8f353c9c20517618339edd2259a62251e7a61b8294599bd6",
+    "integrity": "sha256-GpTdFgai7IyPNTycIFF2GDOe3SJZpiJR56YbgpRZm9Y="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "de3f1b3384d216007a7359b279f196058d8cae110e70aa1387d87429eade5461"
+  },
+  "fileTreeSha256": "sha256:fdee4bf800d6f3705bc34040d70df78732dd6b05d42eb6baea70584843065361",
+  "installedVersion": "1.0.6"
+}

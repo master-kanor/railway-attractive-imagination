@@ -1,0 +1,8 @@
+Source: Railway project attractive-imagination / service OpenClaw
+Project ID: 2979019f-9fc8-4540-ba95-390a172dd140
+Environment: production / 3d350743-caa2-47f7-bf65-7d0cffd9ca2a
+Service: OpenClaw / 13070969-a5fc-4f3e-92ba-db6e24cbe32d
+Export: 2026-12-17 Asia/Manila
+Included: lcm.db with matching WAL/SHM files and workspace safe subset
+Excluded: credentials, secrets, browser cookies/HAR, node_modules, .git, Railway variables, OAuth tokens
+Note: local OpenClaw 2026.12.10 uses agent SQLite stores; direct LCM session-store activation is not asserted.

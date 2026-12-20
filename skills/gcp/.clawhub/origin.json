@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "gcp",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120826075,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "e34b75621200d61de0e9208fee6ddfed175633e3c778160808bcfa8545c0d432",
+    "integrity": "sha256-40t1YhIA1h3g6SCP7m3f7RdWM+PHeBYICLz6hUXA1DI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "aa5942295d89dafe808f9261fe1940d6220a36c873c11736172cf70281080bc7"
+  },
+  "fileTreeSha256": "sha256:059db1a08e608868fdca2d0cccbfcb12ca7c854d168aafbcaea27c0bfafed976",
+  "installedVersion": "1.0.2"
+}

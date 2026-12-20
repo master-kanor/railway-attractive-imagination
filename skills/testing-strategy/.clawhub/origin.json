@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "testing-strategy",
+  "ownerHandle": "clawkk",
+  "installedAt": 1797120977514,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "80327f55b23188ca4888052ed4c864f43b3f3c4f4d3355d5b9dd8fcdce56abcb",
+    "integrity": "sha256-gDJ/VbIxiMpIiAUu1Mhk9Ds/PE9NM1XVud2Pzc5Wq8s="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "05410304bad2fd3898e686a6d0834659bfdcd76137f2141f26fc8688885cb951"
+  },
+  "fileTreeSha256": "sha256:ea9eaaee23a41dcfe193b9ab0d7233a64b7419e789dd0a8fa527dc5cfcfc3cdd",
+  "installedVersion": "1.0.0"
+}

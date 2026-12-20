@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ssl",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120912890,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "641ccddc9e444385dd1c62f8be8855c6fb08155578cc20b5a0adcccffdd9ff91",
+    "integrity": "sha256-ZBzN3J5EQ4XdHGL4vohVxvsIFVV4zCC1oK3Mz/3Z/5E="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9f592af6318c304da346ee0a278a98440d79f7349c03213ed1002132e877fab7"
+  },
+  "fileTreeSha256": "sha256:f28431ffa93e74ece755d56379e8e2debde37a87f2485a5aeb7552e50931a13f",
+  "installedVersion": "1.0.2"
+}

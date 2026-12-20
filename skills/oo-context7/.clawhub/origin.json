@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "oo-context7",
+  "ownerHandle": "oomol",
+  "installedAt": 1797135530524,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "81660e114a0b3f134a4b03da045532ba3f10343342408884ab72d9f6d1d70097",
+    "integrity": "sha256-gWYOEUoLPxNKSwPaBFUyuj8QNDNCQIiEq3LZ9tHXAJc="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "26c61768ed1601cc28850ebfc6a96d3abd3d054eacc4664621bcbdc924a70bdf"
+  },
+  "fileTreeSha256": "sha256:b9b24e4f54e4c7704f1fd249d3f087f4d48606d226910775c1254adf7961d7ba",
+  "installedVersion": "1.0.4"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "autonomous-research",
+  "ownerHandle": "tobisamaa",
+  "installedAt": 1797133805972,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "c8c795dce0c8c6c7752994f3a844a74c2f180af18055679596e4ac404ba4b395",
+    "integrity": "sha256-yMeV3ODIxsd1KZTzqESnTC8YCvGAVWeVluSsQEuks5U="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "bc4ec82b16d156044f7ee69ab20c6d792e165861ae2bf3f6534eb4008cbbb696"
+  },
+  "fileTreeSha256": "sha256:84e5db260eded24578f8e32894099d9c1034844641f2f1560016b29ddedd89a9",
+  "installedVersion": "1.0.0"
+}

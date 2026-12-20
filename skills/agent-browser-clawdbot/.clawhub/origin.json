@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "agent-browser-clawdbot",
+  "ownerHandle": "matrixy",
+  "installedAt": 1797122847563,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "668062b7101213f057363c1cd7aa840ac924ace6755f6efd5f31ce5129b7d9b1",
+    "integrity": "sha256-ZoBitxASE/BXNjwc16qECskkrOZ1X279XzHOUSm32bE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9643b9c65476eedd5ab353956c31a4d4ce9ad225f9a786d23376a43893f59979"
+  },
+  "fileTreeSha256": "sha256:376493804261dc1aa53703a9445ede72d93c959c40ee8a4d3efa10ec5adf0816",
+  "installedVersion": "0.1.0"
+}

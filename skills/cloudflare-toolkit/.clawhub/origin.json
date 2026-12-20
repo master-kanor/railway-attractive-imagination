@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "cloudflare-toolkit",
+  "ownerHandle": "insipidpoint",
+  "installedAt": 1797122689712,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "6609f77e7ee3175b8a679a5c6e083b69cf09e3254e16e0bb31ad581b3830426c",
+    "integrity": "sha256-Zgn3fn7jF1uKZ5pcbgg7ac8J4yVOFuC7Ma1YGzgwQmw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "1dcf0225b1a196210c0a1a9877f8b3b5181539071ea8845adb1b5e821bf38d25"
+  },
+  "fileTreeSha256": "sha256:1308f476ba0130e751ce624a544a8244a0e33779105404b95d866582c3742990",
+  "installedVersion": "1.5.0"
+}

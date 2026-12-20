@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "notion",
+  "ownerHandle": "steipete",
+  "installedAt": 1797117846494,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "1361b2c85d0faf62abc7669a39eba777a7b1c71c5a94af9f42d90f8724c09413",
+    "integrity": "sha256-E2GyyF0Pr2Krx2aaOeund6exxxxalK+fQtkPhyTAlBM="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "1002bcb8230ff496b65c2cb030737ed561c8c85fa1f823bed9192550e282a6fa"
+  },
+  "fileTreeSha256": "sha256:02f488d47990c06ac13ff75fc2f5d9d640ff8716393b73e1fdf180647a760f12",
+  "installedVersion": "1.0.0"
+}

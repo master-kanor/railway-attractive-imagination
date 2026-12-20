@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "intelligent-delegation",
+  "ownerHandle": "hogpile",
+  "installedAt": 1797133881315,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "752d45c89b111da1d0a59ccfdff3c107b28753b9f188a7fba75e9bf5a7621199",
+    "integrity": "sha256-dS1FyJsRHaHQpZzP3/PBB7KHU7nxiKf7p16b9adiEZk="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "a686fba484e694cc8a0aa45060bba92daa87bde68bf70e610bdb25017a408cd1"
+  },
+  "fileTreeSha256": "sha256:88d04c39d5ce7a01701afacff922393576e87bd367daa44073a36d282d17deed",
+  "installedVersion": "1.0.0"
+}

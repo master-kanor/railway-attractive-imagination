@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "email-gmail-outlook",
+  "ownerHandle": "porteden",
+  "installedAt": 1797117751348,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0e9069ccda7c9f893d48cf5e1b8d77e148de3946d93f2d04d4f2fedf1d925aeb",
+    "integrity": "sha256-DpBpzNp8n4k9SM9eG4134UjeOUbZPy0E1PL+3x2SWus="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9474297df73aff9ecae3727d3068293783ba16d30f2162675eaab147e2449143"
+  },
+  "fileTreeSha256": "sha256:7c2a87f6b39375ee55a08f60afe8ff7239d6e9fe4aa56b29895bdeedb757a660",
+  "installedVersion": "1.0.7"
+}

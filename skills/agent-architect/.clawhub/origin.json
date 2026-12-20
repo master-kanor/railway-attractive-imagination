@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "agent-architect",
+  "ownerHandle": "contrario",
+  "installedAt": 1797133746767,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "82fbbe84327d63337a53c8d434cec3601eb9acec4a29abbb66ba173c888e0ed1",
+    "integrity": "sha256-gvu+hDJ9YzN6U8jUNM7DYB65rOxKKau7ZroXPIiODtE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "d6085f9a605298e0a63cf39d60f97742ac73e47d65fcefda8d492675d4621312"
+  },
+  "fileTreeSha256": "sha256:9766a9b50095af5626fab916e473f920ce9bafcfd6884be5224d05e1163512fb",
+  "installedVersion": "1.0.4"
+}

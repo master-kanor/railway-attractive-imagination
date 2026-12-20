@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "nm-conjure-codex-delegation",
+  "ownerHandle": "athola",
+  "installedAt": 1797133907680,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "9832c6b1c1f6df3a87c753328152ff2a6371c4f935b457e4e23192cf4afb8168",
+    "integrity": "sha256-mDLGscH23zqHx1MygVL/KmNxxPk1tFfk4jGSz0r7gWg="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4546850c3c5d0e3d0f0116b248e0132d365780adf7a12702057725be7cd6e00a"
+  },
+  "fileTreeSha256": "sha256:05f10aa475376dba44e28caa46d0166300e06931633a153a0097eaf476319616",
+  "installedVersion": "1.10.5"
+}

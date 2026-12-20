@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "memory-setup",
+  "ownerHandle": "jrbobbyhansen-pixel",
+  "installedAt": 1797122769112,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "178673e756f3640f9f334bf0f97bb24e463241df7dec7529d3304c265fc47ae5",
+    "integrity": "sha256-F4Zz51bzZA+fM0vw+XuyTkYyQd997HUp0zBMJl/EeuU="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "92023a48f5bfb5d4da2e1993877b684de86a0385bfb13766060a9bbd2872b3fd"
+  },
+  "fileTreeSha256": "sha256:ef514465e62d6a63d1d4dbc7926f641a8b2f64a8fb4a5d673a6ea0fc02411352",
+  "installedVersion": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "docker",
+  "ownerHandle": "haidiantoutou",
+  "installedAt": 1797117901164,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "c3c434cf32813e6583317549da36bf85499ac720300fc46c6f59ca2b99d76367",
+    "integrity": "sha256-w8Q0zzKBPmWDMXVJ2ja/hUmaxyAwD8Rsb1nKK5nXY2c="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "463cbf009dd9c48ac278f960fe97a9bc53158ac2178516483698970c94f7cb5e"
+  },
+  "fileTreeSha256": "sha256:c6fd4963a78b6046fa5f9d6578402b70c449a77d3a558d16f495afd07c5fe82b",
+  "installedVersion": "1.0.0"
+}

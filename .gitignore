@@ -1,0 +1,40 @@
+# Binaries / large files
+*.db
+*.db-shm
+*.db-wal
+*.tar.gz
+*.zip
+*.tar
+*.pkg
+*.dmg
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+.pnpm/
+.npm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local / sensitive data
+memory/
+.dreams/
+imports/lcm.db*
+.env
+.env.local
+*.pem
+*.key
+*.crt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

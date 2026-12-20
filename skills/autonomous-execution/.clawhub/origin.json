@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "autonomous-execution",
+  "ownerHandle": "pouyakhodadust-eng",
+  "installedAt": 1797133792962,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "43b2f98a659a4d35f51b248b37bad509aa9b5db10eaff15bcfa86b3bb64bab85",
+    "integrity": "sha256-Q7L5imWaTTX1GySLN7rVCaqbXbEOr/Fbz6hrO7ZLq4U="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "b7746806f53d38e62c2db17365a3e6e2515f3b02cfe4e0e7744dfdbee5a07052"
+  },
+  "fileTreeSha256": "sha256:ad4fb408a04a0e31127e64e167398129af6026a6d2b08b16836d7920c383c5d7",
+  "installedVersion": "1.1.0"
+}

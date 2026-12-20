@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "terminal",
+  "ownerHandle": "agistack",
+  "installedAt": 1797117801825,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "bc4ddca8352902d216334027a3328e615ccc23c66b66bd7e051f2989d65831a9",
+    "integrity": "sha256-vE3cqDUpAtIWM0AnozKOYVzMI8ZrZr1+BR8pidZYMak="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "91536a1d754049c015c2de2fe26d3b5ed2c1c61b7249c0adc42586a3c3b02415"
+  },
+  "fileTreeSha256": "sha256:42abf7ddcebd1a258a5a2c5299345ee30410163193773d219503ead625f97497",
+  "installedVersion": "1.0.2"
+}

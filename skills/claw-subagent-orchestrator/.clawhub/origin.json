@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "claw-subagent-orchestrator",
+  "ownerHandle": "slientrain-new",
+  "installedAt": 1797133709693,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0fa6e27397563530589722780934ff440dcfa5f39de1fd3c2ea8512774764e0d",
+    "integrity": "sha256-D6bic5dWNTBYlyJ4CTT/RA3PpfOd4f08LqhRJ3R2Tg0="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "0bf65e68d457a8d0fb7637d773f7a022a081945b51a392ebc505c440defaca74"
+  },
+  "fileTreeSha256": "sha256:aff06665f00245cedc5b98584e0fa7d73c195d9a24af2caca309ef775e09baa4",
+  "installedVersion": "1.0.1"
+}

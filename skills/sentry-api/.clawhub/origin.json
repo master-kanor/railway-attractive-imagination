@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "sentry-api",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797139422749,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "78c14226dea02dd6dc96125c0247430407091692c6be3da5e33fdb7b65441510",
+    "integrity": "sha256-eMFCJt6gLdbclhJcAkdDBAcJFpLGvj2l4z/be2VEFRA="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "6337dd750520cbad9b711a61e50c1c30ab3e6c70e7fe8f0db79cedbaf8f267c1"
+  },
+  "fileTreeSha256": "sha256:4b207855ace4230963fb5324ea8745cf3320b36bcdf08cfc2d321b8637763d1b",
+  "installedVersion": "1.2.6"
+}

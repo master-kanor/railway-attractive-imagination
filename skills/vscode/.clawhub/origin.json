@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "vscode",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797121022367,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "38998c52c3197986b09ddcbfb4121ed454c9c3802389f60abd2ff2740f652fcf",
+    "integrity": "sha256-OJmMUsMZeYawndy/tBIe1FTJw4AjifYKvS/ydA9lL88="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "d208d8fd34f64659bf77123e35181c66cf79785340fe085e7b65926d39bcda0a"
+  },
+  "fileTreeSha256": "sha256:922850abaf5d5b111440a9cdaa015eaf831859789429f7e476aabc0951d305c0",
+  "installedVersion": "1.0.2"
+}

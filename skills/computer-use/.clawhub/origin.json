@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "computer-use",
+  "ownerHandle": "ram-raghav-s",
+  "installedAt": 1797135483080,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "b060db9c52483e1025f3f4b1022606f302aedaf7de047f297b9409f820361b1c",
+    "integrity": "sha256-sGDbnFJIPhAl8/SxAiYG8wKu2vfeBH8pe5QJ+CA2Gxw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "6c5447dacdfa36a87ceed5734e75268dce6dd81046c0d14fa7150fc5506bc7d2"
+  },
+  "fileTreeSha256": "sha256:65f695d84b9c159d6ef1f890c9c3c005ca79868189edb7c519796d0ea871f970",
+  "installedVersion": "1.2.1"
+}

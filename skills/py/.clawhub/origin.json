@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "py",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797121075282,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "550abdcf6d7be3e8ab7e5e8e969542d3c6f16f2e76b42f79ba4d6c2eff4865ef",
+    "integrity": "sha256-VQq9z2174+irfl6OlpVC08bxby52tC95uk1sLv9IZe8="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "625b4c811436cc9654cfa9852663806875da772cefaf9df3f0efa9979a719b46"
+  },
+  "fileTreeSha256": "sha256:9e144bf20f0c7a02399894619144b2360675c3f89ffa05345419354bbdcedaa1",
+  "installedVersion": "1.0.4"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "mcporter",
+  "ownerHandle": "steipete",
+  "installedAt": 1797139594911,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0f905c0b73db288548b490f39ea8ea37876a04b601a2abc61b4928e7cac6092d",
+    "integrity": "sha256-D5BcC3PbKIVItJDznqjqN4dqBLYBoqvGG0ko58rGCS0="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "475253164a0cca240679819497abd35bcd708162ab0f399990468d94d55a6d15"
+  },
+  "fileTreeSha256": "sha256:d61c8468686daee5b5dd5af582089124613565222a581e545a838c46332a1ee1",
+  "installedVersion": "1.0.0"
+}

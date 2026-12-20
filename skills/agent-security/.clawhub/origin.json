@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "agent-security",
+  "ownerHandle": "deyogaid",
+  "installedAt": 1797121002658,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "abdb04447f034c282bd092969e85bf8d29adffd20a90c3916d13f12061aec96c",
+    "integrity": "sha256-q9sERH8DTCgr0JKWnoW/jSmt/9IKkMORbRPxIGGuyWw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "2ef94db6d30abda06983fad06839a752529accb166e709c3ae584e32afb27c22"
+  },
+  "fileTreeSha256": "sha256:edadc9dc2ac6131f2c3b2f8e46df2098d57ec7a11f0fb2bab64827d8ee471cc3",
+  "installedVersion": "1.0.0"
+}

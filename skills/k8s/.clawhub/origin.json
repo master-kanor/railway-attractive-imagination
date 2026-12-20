@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "k8s",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120734644,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "25d364bbe276c99b07946d7a4a796de0de0f7e6acdc476e020db199a676fe153",
+    "integrity": "sha256-JdNku+J2yZsHlG16Snlt4N4PfmrNxHbgINsZmmdv4VM="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "a718ebfd9799ff7c9f091ac1c472b222c8cb7270f86e849648ccd0efdc586db4"
+  },
+  "fileTreeSha256": "sha256:11b0b72dbae87695958a5e40adfc07ddd56abe7a9717a27c5ef4bd46606f6bc6",
+  "installedVersion": "1.0.5"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ci-cd",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797117951711,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "daabc257f124a2fe23bb9f39a037feaf6d1a7e98d2896fc2e2fc2fdcbd2e9071",
+    "integrity": "sha256-2qvCV/Ekov4ju585oDf+r20afpjSiW/C4vwv3L0ukHE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "b52854f0e9fd1e28846e65c6c93b6139eca425db91e2ee7c7343c909c570ed5a"
+  },
+  "fileTreeSha256": "sha256:24131b7aa846eea517e7c74daec7b01f333584ee2ab69182e7b51b474fe83920",
+  "installedVersion": "1.0.0"
+}

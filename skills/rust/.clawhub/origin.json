@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "rust",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797121119531,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "f7c7b7d34c24a49eacd4e885199474cd6dd54d719c9025e374274dd2b08fc174",
+    "integrity": "sha256-98e300wkpJ6s1OiFGZR0zW3VTXGckCXjdCdN0rCPwXQ="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "17fea05e7a558298d7a229d29d274152d6d1078b5be06cedd36f6f79f523533d"
+  },
+  "fileTreeSha256": "sha256:f1350d42f58130bc6e78397299ecd30274b2930f682c25f21179f879e9e9027f",
+  "installedVersion": "1.0.3"
+}

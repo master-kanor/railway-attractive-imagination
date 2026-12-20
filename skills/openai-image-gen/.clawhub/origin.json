@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "openai-image-gen",
+  "ownerHandle": "steipete",
+  "installedAt": 1797119792454,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "67c904153fd5a53e684f229688475b65b6d88ac3682abc1a075f99466f5930f2",
+    "integrity": "sha256-Z8kEFT/VpT5oTyKWiEdbZbbYisNoKrwaB1+ZRm9ZMPI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "10e0537c59f71511225e6abeb947837d16ef2b90dfe005595309989153c4d2b9"
+  },
+  "fileTreeSha256": "sha256:160ecea98ae24970fb955a5ea47a6fd46a2865cbfb8a812172a085b29b499517",
+  "installedVersion": "1.0.1"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "calendar-skill",
+  "ownerHandle": "porteden",
+  "installedAt": 1797117760972,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "ad315a129c8fc5c4171036115e1097d9ed0ff19eaac8c430f8de5c8f297783cf",
+    "integrity": "sha256-rTFaEpyPxcQXEDYRXhCX2e0P8Z6qyMQw+N5cjyl3g88="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "ec28cb5c3bdb57e8390adac911b81f76cf3e016afaa180309091d6cb409e92b3"
+  },
+  "fileTreeSha256": "sha256:8e3817c444de07fa2978bfd0e0eaf45669769fd505025c6916a20cf857e51c1e",
+  "installedVersion": "1.0.4"
+}

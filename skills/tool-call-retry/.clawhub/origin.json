@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "tool-call-retry",
+  "ownerHandle": "ayalili",
+  "installedAt": 1797133836576,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "eef382d77971cb40bb8b240268bede3df6fb8bb34fc34f4bad1129e4fdc90ec1",
+    "integrity": "sha256-7vOC13lxy0C7iyQCaL7ePfb7i7NPw09LrREp5P3JDsE="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "f2df41d524083f1444e248db2f95d927e5dd4efecb90aa8291c25248681d495c"
+  },
+  "fileTreeSha256": "sha256:50ac84d39ba751f476bd9d29ef34a7888d90a3a3629cec734b2c95e59a9214b8",
+  "installedVersion": "1.0.1"
+}

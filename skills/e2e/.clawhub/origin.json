@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "e2e",
+  "ownerHandle": "e2e",
+  "installedAt": 1797135452740,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "7a4c1a25205396f1b2f68e5a6659672d410326805a91a584c3260949864ca358",
+    "integrity": "sha256-ekwaJSBTlvGy9o5aZllnLUEDJoBakaWEwyYJSYZMo1g="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "0feaaa0e3856e53b1b05fc75766dca4a90fb8a840323d7bb553240e39fe6b23c"
+  },
+  "fileTreeSha256": "sha256:0029a8397d94091e03465c77d7ad3988465c77b917519eb711f540848beea096",
+  "installedVersion": "1.0.7"
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "tinyfish",
+  "ownerHandle": "tinyfish",
+  "installedAt": 1797117732411,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "2a5005ee44c1bb53174592c51b137b2b501e953fee93667b25f5c28a82550b96",
+    "integrity": "sha256-KlAF7kTBu1MXRZLFGxN7K1AelT/uk2Z7JfXCioJVC5Y="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "26302b75070f65103b5857de2472f1455eca899eb95487b081fc7c17cc0da467"
+  },
+  "fileTreeSha256": "sha256:0c0b39ed0a2dd03e82c901b5d2754eaab7240cffbc4122b802e694f5db3e2dcf",
+  "installedVersion": "1.0.6"
+}

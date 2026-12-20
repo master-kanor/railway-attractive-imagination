@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "stripe-api",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797119772327,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "0781e31709eec4e011560891a7c829ee00f538eaa1967a3f494a65ef3412a34e",
+    "integrity": "sha256-B4HjFwnuxOARVgiRp8gp7gD1OOqhlno/SUpl7zQSo04="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "7c0e0d816e62e1fc91d895543003becdea4413ab6b5729bf82837c18eee5ac10"
+  },
+  "fileTreeSha256": "sha256:33c404152fd787d1c6543538cc223d51e7085280b3cbd931835999379babfe59",
+  "installedVersion": "1.2.12"
+}

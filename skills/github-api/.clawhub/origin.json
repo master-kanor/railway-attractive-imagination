@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "github-api",
+  "ownerHandle": "byungkyu",
+  "installedAt": 1797118338611,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "852cb72f6b54c1408e5ff9d529870cd29d3e9ecb2dff58b5cca646ae954211e7",
+    "integrity": "sha256-hSy3L2tUwUCOX/nVKYcM0p0+nsst/1i1zKZGrpVCEec="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "2a631f2eba3733ccb669ae1055e1123803f22384dbf48d52c54b5a95b7edaaea"
+  },
+  "fileTreeSha256": "sha256:6857cfee84ba58f06f78f1e105e490bb06bec78081417260eb466f49f0b740e0",
+  "installedVersion": "1.2.8"
+}

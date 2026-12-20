@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "golang",
+  "ownerHandle": "bytesagain3",
+  "installedAt": 1797121090418,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "401e54640435a27d7cf32b5a1d694121855e822ae18451c0c82d973120b14fae",
+    "integrity": "sha256-QB5UZAQ1on188ytaHWlBIYVegirhhFHAyC2XMSCxT64="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "109417e824bc7b16f49c142533eb83472057f56b064fb263153d567f6fd5f908"
+  },
+  "fileTreeSha256": "sha256:87b413c24cb273a11363231acbcaed55d7a52a3c94ecb7a4fa7ccbac8e3ba13a",
+  "installedVersion": "2.0.1"
+}

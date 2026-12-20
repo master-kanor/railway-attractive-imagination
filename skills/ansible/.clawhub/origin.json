@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "ansible",
+  "ownerHandle": "ivangdavila",
+  "installedAt": 1797120784506,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "beeb0f036a6d48100c74d6246e2c62432a11ad7ca614889a4c703abb3f0f45fc",
+    "integrity": "sha256-vusPA2ptSBAMdNYkbixiQyoRrXymFIiaTHA6uz8PRfw="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4fa991f583986ab8945737a28bd1a6644006b9f1cad3c4aacaa4c632ec65e912"
+  },
+  "fileTreeSha256": "sha256:f71cf743c350b2a68e1942606af68e9de5028881333022734465daae043e7a0c",
+  "installedVersion": "1.0.0"
+}
